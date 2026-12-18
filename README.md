@@ -38,3 +38,17 @@ Before taking real orders, connect a secure backend (for example Supabase with R
 - Default outside-Harare merchandise minimum: strictly greater than USD 50, excluding VAT and handling.
 - Town/city reference coordinates determine the tariff basis, not the customer's precise home location.
 - Routing attempts to use OSRM road distance. If unavailable, it falls back to an approximate straight-line estimate with a road-detour factor.
+
+## Collection catalogue and artwork
+
+The storefront separates the catalogue into these customer-facing collections:
+
+- **Men** — King Collection (men's boxer briefs only)
+- **Women** — Queen Collection (women's underwear only)
+- **Princess** — Princess Collection (young ladies)
+- **Youth** — Youth Collection (boys' boxer briefs)
+- **Kids** — children's underwear, with girls' and boys' styles
+
+The collection cards and product defaults use the corresponding artwork in `assets/`. Bundle artwork is mapped separately: `his-hers-bundle.png` for **His & Hers Comfort Bundle**, and `family-essentials-bundle.png` for **Family Essentials Bundle**. The family bundle visual brings together the five supplied collection artworks.
+
+On startup, the app migrates the known demo product and bundle IDs to the corrected category and image assignments while retaining their existing prices, stock quantities, orders, and other locally stored custom records. The original JM ESSENTIALS logo assets are retained unchanged.
