@@ -52,3 +52,9 @@ The storefront separates the catalogue into these customer-facing collections:
 The collection cards and product defaults use the corresponding artwork in `assets/`. Bundle artwork is mapped separately: `his-hers-bundle.png` for **His & Hers Comfort Bundle**, and `family-essentials-bundle.png` for **Family Essentials Bundle**. The family bundle visual brings together the five supplied collection artworks.
 
 On startup, the app migrates the known demo product and bundle IDs to the corrected category and image assignments while retaining their existing prices, stock quantities, orders, and other locally stored custom records. The original JM ESSENTIALS logo assets are retained unchanged.
+
+## JM Rewards and monthly photo competition
+
+This version adds a 5% friend discount, a 5% referrer coupon issued only after a referred order is marked Delivered, 90-day coupon expiry, customer referral links, a monthly photo-entry workflow, and an admin review/winner screen. See `JM_REWARDS_SETUP.md` for the campaign rules, limitations and live-backend setup. The Supabase schema foundation is in `supabase/jm_rewards_schema.sql`.
+
+**Important:** The current GitHub Pages implementation is a browser-local demonstration. For live multi-customer tracking across devices, run the Supabase schema and connect Supabase Auth/database/RPCs as described in `JM_REWARDS_SETUP.md`. Do not deploy the localStorage demo as a production referral or customer-data system.
